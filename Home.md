@@ -4,5 +4,5 @@ This is a home page for How To Guides related to producing production ready Intu
 
 The following guides are currently available:
 
-* [Importing & Running from Eclipse](https://github.com/IntuitPartnerPlatform/SampleApp-TimeTracking_Invoicing-Java/wiki/Importing-Project-into-Eclipse-IDE)
+* [Importing & running application from Eclipse](https://github.com/IntuitPartnerPlatform/SampleApp-TimeTracking_Invoicing-Java/wiki/Importing-Project-into-Eclipse-IDE)
 * [OAuth How To Guide (Java)](https://github.com/IntuitPartnerPlatform/SampleApp-TimeTracking_Invoicing-Java/wiki/OAuth-How-To-Guide-(Java)) 
