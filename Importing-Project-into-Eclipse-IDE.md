@@ -4,11 +4,14 @@ Written using *Luna Service Release 1 (4.4.1)*
 
 
 1. Download the eCommerce Sample App from GitHub
+
     ```
     $ git clone git@github.com:IntuitDeveloper/SampleApp-ECommerce_Payments_SalesReceipt-Java.git
     ```
     or download via .zip file.
+
 2. In the root of the repository, run:
+
     ```
     $ ./gradlew eclipse
     ```
