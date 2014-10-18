@@ -6,4 +6,4 @@ The following guides are currently available:
 
 * [Importing & running application from Eclipse](https://github.com/IntuitDeveloper/SampleApp-TimeTracking_Invoicing-Java/wiki/Importing-Project-into-Eclipse-IDE)
 * [Importing & running application from Intellij](https://github.com/IntuitDeveloper/SampleApp-TimeTracking_Invoicing-Java/wiki/Importing-Project-to-Intellij-IDE)
-* [OAuth How To Guide (Java)](https://github.com/IntuitDeveloper/wiki/OAuth-How-To-Guide-(Java)) 
+* [OAuth How To Guide (Java)](https://github.com/IntuitDeveloper/SampleApp-TimeTracking_Invoicing-Java/wiki/OAuth-How-To-Guide-(Java)) 
