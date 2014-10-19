@@ -1,12 +1,12 @@
-eCommerce Sample Application with Eclipse
+Time Tracking Sample Application with Eclipse
 ---
 Written using *Luna Service Release 1 (4.4.1)*
 
 
-1. Download the eCommerce Sample App from GitHub
+1. Download the Time Tracking Sample App from GitHub
 
     ```
-    $ git clone git@github.com:IntuitDeveloper/SampleApp-ECommerce_Payments_SalesReceipt-Java.git
+    $ git clone git@github.com:IntuitDeveloper/SampleApp-TimeTracking_Invoicing-Java.git
     ```
     or download via .zip file.
 
