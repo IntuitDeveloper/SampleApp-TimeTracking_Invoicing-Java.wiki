@@ -72,7 +72,7 @@ public interface OAuthInfoProvider {
         String requestToken, String requestTokenSecret);
     public CompanyRequestTokenSecret getCompanyRequestTokenSecret(String requestToken);
     public void setAccessTokenForCompany(String appCompanyId, 
-        String realmId, AccessTokenValues accessTokenValues);
+        String realmId, String accessTokenValues);
 }
 ```
 
