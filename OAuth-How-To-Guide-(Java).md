@@ -28,7 +28,7 @@ The following terms will be used a lot so lets give them some brief definitions.
 
 ### The Intuit OAuth 1.0 Flow
 
-The OAuth flow must done once for every Small Business company that a given App wants to connect to. This guide assumes that you want just enough information to get OAuth working in your app. For a detailed explanation of Intuit’s OAuth 1.0 flow please see this [page]. Intuit is working to implement an OAuth 2.0 flow, but currently OAuth 1.0 is the only way to connect an app to a Small Business company.
+The OAuth flow must done once for every Small Business company that a given App wants to connect to. This guide assumes that you want just enough information to get OAuth working in your app. For a detailed explanation of Intuit’s OAuth 1.0 flow please see this [page](https://developer.intuit.com/docs/0100_accounting/0060_authentication_and_authorization/connect_from_within_your_app). Intuit is working to implement an OAuth 2.0 flow, but currently OAuth 1.0 is the only way to connect an app to a Small Business company.
 
 ### Code Snippets
 The code snippets in this guide are based on the Time Tracking sample app. As such, the samples are written in Java using the Spring Framework. 
@@ -99,7 +99,7 @@ public class CompanyRequestTokenSecret {
 }
 ```
 
-The OAuthInfoProvider and the CompanyRequestTokenSecret classes are not currently provided in any Intuit published jar files, so you will need to add these to your project. 
+The OAuthInfoProvider and the CompanyRequestTokenSecret classes are not currently provided any Intuit published jar files, so you will need to add these to your project. 
 
 ### Implement your “Request Token” REST endpoint
 
@@ -269,7 +269,6 @@ At this point you should be able to:
 3. Sign In With Your Intuit account
 4. Click the Authorize Button
 5. Make SDK/API calls against the Company you just authorized using the Realm Id, Access Token, and Access Token Secret
-
 
 
 
